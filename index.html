@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-  <title>Money Breakdown</title>
+  <title>Money Breakdown Tool</title>
 
   <!-- Helps it feel more like a home-screen app -->
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -44,7 +44,7 @@
   </style>
 </head>
 <body>
-  <h1>💰 Money Breakdown</h1>
+  <h1>💰 Money Breakdown Tool</h1>
 
   <div class="card">
     <label for="amount">Enter amount</label>
@@ -78,11 +78,10 @@
 
 <script>
   const splits = [
-    { name: "Household", pct: 0.50 },
-    { name: "Tax", pct: 0.15 },
-    { name: "Charitable Giving", pct: 0.10 },
-    { name: "Giving (Family)", pct: 0.05 },
-    { name: "Investing", pct: 0.20 },
+    { name: "Living Expenses", pct: 0.50 },
+    { name: "Tax", pct: 0.25 },
+    { name: "Savings", pct: 0.15 },
+    { name: "Fun Money", pct: 0.10 },
   ];
 
   const amountEl = document.getElementById("amount");
